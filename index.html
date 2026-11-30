@@ -3,21 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uma página estruturada por tabelas sobre filmes em catálogo">
     <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="/css/global.css">
 </head>
 <body>
+    <!-- cabeçalho -->
+    <header class="header-title">
+        <h1>Catálogo de Filmes</h1>
+        <p class="header-title__description"></p>
+    </header>
+    
+    <!-- conteúdo principal -->
     <main class="main-content">
-        <header class="header-title">
-            <h1>Catálogo de Filmes</h1>
-            <p class="header-title__description"></p>
-        </header>
-
         <table class="table-filmes">
             <!-- descrição da tabela para leitores de tela -->
             <caption>Tabela de filmes e suas descrições</caption>
 
-            <!-- cabeçalho -->
+            <!-- cabeçalho da tabela -->
             <thead>
                 <th scope="col">Cartaz</th>
                 <th scope="col">Descrição</th>
@@ -26,6 +29,52 @@
                 <th scope="col">Data</th>
                 <th scope="col">Audio</th>
             </thead>
+
+            <!-- corpo da tabela -->
+            <tbody>
+                <tr>
+                    <td></td>
+                    <td>Ambientado 24 anos antes da trilogia original, o filme acompanha o jovem Haymitch Abernathy escolhido como tributo do Distrito 12 para o 50º Jogos Vorazes (Segundo Massacre Quaternário), edição especial em que a Capital envia o dobro de jovens — 48 tributos — para lutar pela sobrevivência na arena.</td>
+                    <td></td>
+                    <td>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                            <li>Item 2</li>
+                        </ul>
+                    </td>
+                    <td>20 de novembro de 2026 (Brasil)</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Alexandre, Lima, Rocha e Diguinho enfrentam um novo perrengue ao aceitarem viajar para um destino paradisíaco que acaba escondendo acomodações precárias, imprevistos financeiros e confusões familiares que testam a amizade do grupo.</td>
+                    <td></td>
+                    <td>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                            <li>Item 2</li>
+                        </ul>
+                    </td>
+                    <td>5 de novembro de 2026 (Brasil)</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Um grupo de jovens descobre uma cidade secreta habitada por bruxas e criaturas mágicas, precisando aprender a controlar poderes ocultos para impedir que uma antiga ameaça destrua o equilíbrio entre o mundo mágico e o mundo humano.</td>
+                    <td></td>
+                    <td>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                            <li>Item 2</li>
+                        </ul>
+                    </td>
+                    <td>26 de novembro de 2026 (Brasil)</td>
+                    <td></td>
+                </tr>
+            </tbody>
         </table>
     </main>
 </body>
