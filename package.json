@@ -1,0 +1,16 @@
+{
+  "name": "catalogo_filmes",
+  "version": "1.0.0",
+  "description": "Uma página estruturada por tabelas sobre filmes em catálogo",
+  "keywords": [
+    "Filmes",
+    "Catálogo"
+  ],
+  "license": "ISC",
+  "author": "Rafaela Câmara",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
