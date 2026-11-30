@@ -1,0 +1,14 @@
+-----------------------------------
+Já está pronto.... 
+-----------------------------------
+
+Projeto: Catálogo de Filmes
+------------------------------------------------------
+ - Criar o projeto com estruturação json (npm init)
+ - Criar um repositório público no GitHub
+ - Fazer comits utilizando os verbos corretos
+------------------------------------------------------
+
+Continuar a partir de... 
+
+Separação de arquivos por responsabilidades:
