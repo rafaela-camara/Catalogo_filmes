@@ -13,26 +13,34 @@
 }
 
 .main-content{
-    width: 100%;
+    max-width: 110rem;
 }
 
 .table-filmes{
     width: 100%;
     border-collapse: collapse;
-    border: 1px solid color(#640909);
+    margin: 10px 60px;
 }
 
-.table-filmes__title{}
+.table-filmes__title{
+    font-size: var(--font-size-medio);
+    color: var(--color-text-title);
+}
 
-.table-filmes__header th{
+.table-filmes__header{
+    background-color: var(--color-header-table);
+    color: var(--color-text-b);
+}
+.table-filmes__header th,
+.table-filmes__body td{
     padding: 14px 16px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #d8d8d8;
     text-align: center;
 }
 
 
 .table-filmes__img{
-   width: 200px; 
+   width: 150px; 
 }
 
 .table-filmes__video{

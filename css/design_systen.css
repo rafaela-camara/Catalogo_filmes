@@ -1,4 +1,8 @@
 :root{
     --color-header:#640909;
+    --color-header-table:#5e1111;
     --color-text-b:#fff;
+    --color-text-title:#3f0808;
+
+    --font-size-medio: 20px ;
 }
