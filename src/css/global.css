@@ -1,5 +1,5 @@
-@import url(/css/reset.css);
-@import url(/css/design_systen.css);
+@import url(/src/css/reset.css);
+@import url(/src/css/design_systen.css);
 
 .header-title{
     background-color: var(--color-header);
@@ -19,10 +19,12 @@
 
 .main-title{
     font-size: var(--font-size-grande);
+    margin: 0 20px;
 }
 
 .main-text{
     font-size: var(--font-size);
+    margin: 0 25px;
 }
 
 .table-filmes{
@@ -44,7 +46,7 @@
 .table-filmes__header th,
 .table-filmes__body td{
     padding: 14px 16px;
-    border: 1px solid #d8d8d8;
+    border: 1px solid var( --color-border);
     text-align: center;
 }
 
@@ -63,4 +65,8 @@
     width: 100%;
     border-collapse: collapse;
     margin: 30px 60px;
+}
+
+.table-filmes__atores{
+    width: 200px;
 }
