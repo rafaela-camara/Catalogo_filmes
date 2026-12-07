@@ -58,3 +58,9 @@
     width: auto;
     
 }
+
+.table-filmes__mega{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 60px;
+}
