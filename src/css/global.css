@@ -1,5 +1,5 @@
 @import url(/src/css/reset.css);
-@import url(/src/css/design_systen.css);
+@import url(/src/css/design_system.css);
 
 .header-title{
     background-color: var(--color-header);
@@ -69,4 +69,9 @@
 
 .table-filmes__atores{
     width: 200px;
+}
+
+.table-filmes-mega__video{
+    height: 200px;
+    width: auto;
 }
