@@ -14,17 +14,27 @@
 
 .main-content{
     max-width: 110rem;
+    margin: 10px;
+}
+
+.main-title{
+    font-size: var(--font-size-grande);
+}
+
+.main-text{
+    font-size: var(--font-size);
 }
 
 .table-filmes{
     width: 100%;
     border-collapse: collapse;
-    margin: 10px 60px;
+    margin: 30px 60px;
 }
 
 .table-filmes__title{
     font-size: var(--font-size-medio);
     color: var(--color-text-title);
+    text-align: left;
 }
 
 .table-filmes__header{
